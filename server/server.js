@@ -10,9 +10,7 @@ const app = express();
 const port = 3000;
 
 app.use('/', express.static('public'));
-// app.use(cors());
-
-
+app.use(cors());
 
 app.get('/hello', (req, res) => {
     res.send("Hello World!, This is Pavithra's Personal Budget homepage");
